@@ -1,0 +1,47 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+.turbo/
+out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Models
+silero_vad.onnx
+
+# Database
+*.db
+*.sqlite3
+
+# Media uploads
+uploads/
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+firebase-service-account.json
+
+# Logs
+*.log
+server.log
