@@ -1,0 +1,14 @@
+{
+  "name": "शिकायत — Shikayat",
+  "short_name": "Shikayat",
+  "description": "Voice-first civic complaint system",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0C0A09",
+  "theme_color": "#0C0A09",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
